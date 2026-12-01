@@ -54,6 +54,7 @@ defaults:
 
 # 排除文件
 exclude:
+  - _diaries/2026-03-23-diary.md
   - Gemfile
   - Gemfile.lock
   - node_modules

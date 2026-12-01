@@ -29,3 +29,9 @@ desktop.ini
 # 临时文件
 *.tmp
 *.temp
+
+# Private drafts and local editor settings
+/_drafts/
+/.claude/
+/.obsidian/
+/_diaries/2026-03-23-diary.md
